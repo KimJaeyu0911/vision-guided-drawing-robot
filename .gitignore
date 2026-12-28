@@ -1,0 +1,15 @@
+# 실행할 때마다 생기는 결과
+/results/
+# RemoteAPIClient가 자동으로 받는 라이브러리
+*.jar
+# MATLAB 임시 파일
+*.asv
+*.autosave
+*.m~
+slprj/
+# 보고서와 OS 파일
+*.docx
+*.pdf
+~$*
+Thumbs.db
+.DS_Store
